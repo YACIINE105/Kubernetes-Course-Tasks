@@ -1,0 +1,6 @@
+# Exported images and local tooling
+*.tar
+*.tar.gz
+.venv/
+__pycache__/
+*.pyc

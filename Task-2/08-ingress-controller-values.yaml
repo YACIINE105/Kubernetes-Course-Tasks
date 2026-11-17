@@ -1,0 +1,4 @@
+# Helm values, NOT a Kubernetes manifest. See README for installation.
+controller:
+  service:
+    type: ClusterIP
