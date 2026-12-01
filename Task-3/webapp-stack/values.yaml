@@ -1,0 +1,20 @@
+app:
+  replicaCount: 2
+  image:
+    repository: webapp-api
+    tag: task3
+write:
+  replicaCount: 1
+  image:
+    repository: webapp-mysql
+    tag: task3
+read:
+  replicaCount: 2
+  image:
+    repository: webapp-mysql
+    tag: task3
+storage:
+  node: task3-kubernetes
+  pvSize: 2Gi
+  pvcSize: 2Gi
+ingressClass: traefik

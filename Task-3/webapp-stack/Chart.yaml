@@ -1,0 +1,4 @@
+apiVersion: v2
+name: webapp-stack
+version: 0.1.0
+appVersion: task3
